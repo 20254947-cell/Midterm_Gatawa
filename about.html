@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: white;
+}
+
+header {
+    text-align: center;
+}
+
+nav {
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 25px;
+    padding-bottom: 5px;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #d4af37;
+}
+
+nav ul li a.active {
+    border-bottom: 3px solid #d4af37;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    flex-wrap: wrap; 
+}
+
+.about-container img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 6px solid #5a7d9a;
+    object-fit: cover;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+.about-text h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.description {
+    color: #555;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.about-container {
+    background: #f8f9fa;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Gatawa's Creatives</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section class="about-container">
+
+    <img src="IMG_20251116_184857_8.jpg" alt="Profile">
+
+    <div class="about-text">
+        <h2>About Me</h2>
+
+        <p class="description">
+        My name is Gatawa, and I am a student dedicated to mastering the
+        art of Web Development. This midterm project reflects my journey in
+        understanding how HTML provides the skeleton of a site while CSS
+        provides the visual soul. In this section, I've applied a slate blue-gray 
+        accent to symbolize stability and clarity in design, ensuring everything 
+        fits on one page.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Developed by Gatawa | HUMCOM1 Midterm
+</footer>
+
+</body>
+</html>
